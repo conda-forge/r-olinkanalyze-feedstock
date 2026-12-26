@@ -3,7 +3,7 @@
 
 package:
   name: r-olinkanalyze
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b35fd9daa857004893d8a924ba40ec39d52b33e127198a8f384bf932e8d8e0ac
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
